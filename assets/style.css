@@ -1,0 +1,86 @@
+:root{--navy:#0B2545;--navy2:#13315c;--red:#D7263D;--ink:#1b2433;--grey:#6C757D;--light:#f4f6f9}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Barlow","Helvetica Neue",Arial,"PingFang SC",sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:20;background:rgba(11,37,69,.92);backdrop-filter:blur(8px)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+header .logo img{height:44px}
+nav a{color:#dbe3ee;font-weight:600;letter-spacing:.12em;font-size:13px;margin-left:28px;text-transform:uppercase}
+nav a:hover{color:#fff}
+nav a.cta{background:var(--red);color:#fff;padding:9px 16px;border-radius:3px}
+@media(max-width:760px){nav a:not(.cta){display:none}header .logo img{height:36px}}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;color:#fff;background:linear-gradient(90deg,rgba(6,20,40,.92) 0%,rgba(6,20,40,.55) 55%,rgba(6,20,40,.15) 100%),url(hero_fish.webp) right center/cover no-repeat,var(--navy)}
+.hero .wrap{width:100%}
+.kicker{font-size:13px;letter-spacing:.3em;color:#7fb8e6;font-weight:700;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,7vw,88px);line-height:1.02;font-weight:800;letter-spacing:.02em;margin:18px 0 10px}
+.hero .tag{font-size:clamp(18px,2.2vw,26px);font-style:italic;letter-spacing:.14em;color:#c9d4e3;font-weight:600}
+.hero p.lead{max-width:540px;margin:26px 0 36px;color:#d4dcea;font-size:18px}
+.bar{width:72px;height:4px;background:var(--red);margin-top:24px}
+.btn{display:inline-block;padding:14px 26px;font-weight:700;letter-spacing:.12em;font-size:14px;text-transform:uppercase;border-radius:3px;margin:0 12px 12px 0}
+.btn.red{background:var(--red);color:#fff}.btn.red:hover{background:#b81e33}
+.btn.ghost{border:2px solid rgba(255,255,255,.7);color:#fff}.btn.ghost:hover{background:#fff;color:var(--navy)}
+.btn.navy{background:var(--navy);color:#fff}
+/* sections */
+section{padding:96px 0}
+.sec-head{margin-bottom:48px}
+.sec-head h2{font-size:clamp(30px,4vw,44px);font-weight:800;color:var(--navy);letter-spacing:.02em}
+.sec-head h2 span{color:#1a87c0}
+.sec-head p{color:var(--grey);max-width:640px;margin-top:10px;font-size:17px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+@media(max-width:900px){.grid3{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid #e3e8ef;border-radius:6px;overflow:hidden;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(11,37,69,.12)}
+.card .img{aspect-ratio:4/3;overflow:hidden;background:var(--navy)}
+.card .img img{width:100%;height:100%;object-fit:cover;object-position:center 35%}
+.card .body{padding:22px 24px 26px}
+.card h3{font-size:22px;color:var(--navy);font-weight:800;letter-spacing:.03em}
+.card .sub{color:var(--red);font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:4px 0 10px}
+.card p{color:#556070;font-size:15px}
+.card .more{display:inline-block;margin-top:14px;font-weight:700;color:#1a87c0;font-size:14px;letter-spacing:.08em}
+.light{background:var(--light)}
+/* catalogue teaser */
+.cat{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+@media(max-width:900px){.cat{grid-template-columns:1fr}}
+.cat .stack{position:relative;height:460px}
+.cat .stack img{position:absolute;width:56%;box-shadow:0 20px 50px rgba(11,37,69,.28);border-radius:2px}
+.cat .stack img:nth-child(1){left:0;top:30px;transform:rotate(-5deg)}
+.cat .stack img:nth-child(2){left:22%;top:0;z-index:2}
+.cat .stack img:nth-child(3){left:44%;top:40px;transform:rotate(5deg)}
+.cat ul{list-style:none;margin:22px 0 30px}
+.cat li{padding:8px 0 8px 22px;position:relative;color:#3d4757}
+.cat li:before{content:"";position:absolute;left:0;top:18px;width:10px;height:3px;background:var(--red)}
+/* why */
+.why{background:var(--navy);color:#fff}
+.why .sec-head h2{color:#fff}.why .sec-head p{color:#b8c4d6}
+.feat h4{font-size:19px;letter-spacing:.06em;margin:14px 0 6px}
+.feat p{color:#b8c4d6;font-size:15px}
+.feat .n{font-size:40px;font-weight:800;color:var(--red);line-height:1}
+/* contact */
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+.contact .box{background:var(--light);padding:32px;border-radius:6px}
+.contact .row{margin-bottom:18px}
+.contact .row b{display:block;font-size:12px;letter-spacing:.2em;color:var(--grey);text-transform:uppercase}
+.contact .row a,.contact .row span{font-size:20px;color:var(--navy);font-weight:700}
+footer{background:#061428;color:#8b9ab0;padding:36px 0;font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a:hover{color:#fff}
+/* catalogue viewer */
+.viewer{background:#1d2633;min-height:100vh;padding:96px 0 60px}
+.vbar{position:sticky;top:68px;z-index:10;background:#111925;color:#cfd8e4;display:flex;gap:14px;align-items:center;justify-content:center;flex-wrap:wrap;padding:10px 16px;font-size:14px}
+.vbar select{background:#24303f;color:#fff;border:1px solid #3a4758;padding:6px 10px;border-radius:3px}
+.vbar .btn{margin:0;padding:8px 16px;font-size:12px}
+.pages{max-width:920px;margin:24px auto 0;padding:0 16px}
+.pg{margin:0 auto 22px;background:#fff;box-shadow:0 10px 30px rgba(0,0,0,.35);aspect-ratio:595/842;scroll-margin-top:130px}
+.pg{position:relative;overflow:hidden}.pg svg{display:block;width:100%;height:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.pgno{text-align:center;color:#7d8a9c;font-size:12px;margin:-14px 0 18px;letter-spacing:.2em}
+@font-face{font-family:"Barlow";src:url(Barlow-Regular.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Barlow";src:url(Barlow-SemiBold.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Barlow";src:url(Barlow-Bold.woff2) format("woff2");font-weight:700 800;font-display:swap}
+@media(max-width:760px){header .wrap{height:56px}.vbar{top:56px;padding:6px 8px;gap:8px;font-size:12px}.vbar span{display:none}.vbar select{max-width:56vw;padding:4px 6px}.vbar .btn{padding:6px 10px;font-size:11px}.viewer{padding-top:64px}.pages{padding:0 8px}}
