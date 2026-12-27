@@ -10,7 +10,7 @@
 <meta property="og:image" content="https://taichifishing.com/assets/hero_fish.jpg">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="/assets/favicon.png" type="image/png">
-<link rel="stylesheet" href="/assets/style.css">
+<link rel="stylesheet" href="/assets/style.css?v=3">
 </head>
 <body>
 <header><div class="wrap">
@@ -31,15 +31,15 @@
   <div class="sec-head"><div class="kicker" style="color:#D7263D">Product Lines</div><h2>THREE LINES. <span>ONE STANDARD.</span></h2>
   <p>Every spool is built around the same idea: soft in the hand, uncompromising on the hook-set.</p></div>
   <div class="grid3">
-    <a class="card" href="/catalogue/#p7"><div class="img"><img src="/assets/prod_braid.webp" alt="TAI CHI PE braided fishing line X16" loading="lazy"></div>
-      <div class="body"><h3>PE BRAID</h3><div class="sub">X4 · X8 · X9 · X12 · X16</div>
-      <p>Multi-strand PE braid with high tensile strength, thin diameter and smooth casting. Multiple colours and spool lengths.</p><span class="more">SEE SPECS →</span></div></a>
-    <a class="card" href="/catalogue/#p22"><div class="img"><img src="/assets/prod_fluoro.webp" alt="TAI CHI fluorocarbon fishing line" loading="lazy"></div>
-      <div class="body"><h3>FLUOROCARBON</h3><div class="sub">Leader &amp; Main Line</div>
-      <p>Low-visibility leader and main line with high abrasion resistance and fast sinking for clear-water fishing.</p><span class="more">SEE SPECS →</span></div></a>
-    <a class="card" href="/catalogue/#p27"><div class="img"><img src="/assets/prod_nylon.webp" alt="TAI CHI nylon monofilament fishing line" loading="lazy"></div>
-      <div class="body"><h3>NYLON MONO</h3><div class="sub">Spools · 0.4# – 18#</div>
-      <p>Nylon monofilament in bulk and retail spools, multiple colours, full size range from light finesse to heavy duty.</p><span class="more">SEE SPECS →</span></div></a>
+    <a class="card" href="/products/pe-braid/"><div class="img"><img src="/assets/prod_braid.webp" alt="TAI CHI PE braided fishing line X16" loading="lazy"></div>
+      <div class="body"><h3>PE BRAID</h3><div class="sub">X4 – X16 · 0.4# – 20# · 7 – 212 lb</div>
+      <p>Multi-strand PE braid with high tensile strength, thin diameter and smooth casting. Multiple colours and spool lengths.</p><span class="more">SIZE CHART (KG / LB) →</span></div></a>
+    <a class="card" href="/products/fluorocarbon/"><div class="img"><img src="/assets/prod_fluoro.webp" alt="TAI CHI fluorocarbon fishing line" loading="lazy"></div>
+      <div class="body"><h3>FLUOROCARBON</h3><div class="sub">Leader &amp; Main Line · 5 – 32 lb</div>
+      <p>Low-visibility leader and main line with high abrasion resistance and fast sinking for clear-water fishing.</p><span class="more">SIZE CHART (KG / LB) →</span></div></a>
+    <a class="card" href="/products/nylon/"><div class="img"><img src="/assets/prod_nylon.webp" alt="TAI CHI nylon monofilament fishing line" loading="lazy"></div>
+      <div class="body"><h3>NYLON MONO</h3><div class="sub">Spools · 0.4# – 18# · 4 – 82 lb</div>
+      <p>Nylon monofilament in bulk and retail spools, multiple colours, full size range from light finesse to heavy duty.</p><span class="more">SIZE CHART (KG / LB) →</span></div></a>
   </div>
 </div></section>
 
@@ -52,7 +52,7 @@
     <div class="sec-head" style="margin-bottom:0"><h2>BROWSE THE FULL <span>CATALOGUE</span></h2></div>
     <ul>
       <li>49 pages online, no download needed: PE braid, fluorocarbon, nylon and bulk spools</li>
-      <li>Full specification tables: size, diameter, breaking strength</li>
+      <li>Full specification tables: size, diameter, breaking strength (kg; lb charts on each product page)</li>
       <li>Colour line-ups and packaging for every series</li>
       <li>OEM &amp; ODM / private label options</li>
     </ul>
@@ -62,7 +62,7 @@
 
 <section class="why" id="about"><div class="wrap">
   <div class="sec-head"><div class="kicker">About TAI CHI</div><h2>BALANCE IS STRENGTH</h2>
-  <p>Tai Chi teaches that softness overcomes hardness. Our lines follow the same principle: supple and easy to cast, yet steady and strong when the fish is on.</p></div>
+  <p>Tai Chi teaches that softness overcomes hardness. Our lines follow the same principle: supple and easy to cast, yet steady and strong when the fish is on. TAI CHI lines are manufactured by our partner factory in Zhejiang, China, and supplied worldwide under the TAI CHI brand, with OEM packaging for your market.</p></div>
   <div class="grid3">
     <div class="feat"><div class="n">01</div><h4>FULL LINE-UP</h4><p>Braid, fluorocarbon and nylon from one partner: simpler sourcing, consistent quality and one point of contact.</p></div>
     <div class="feat"><div class="n">02</div><h4>OEM &amp; ODM</h4><p>Private label spools and packaging for distributors, retail chains and online sellers.</p></div>
@@ -71,20 +71,45 @@
 </div></section>
 
 <section id="contact"><div class="wrap contact">
+  <div>
   <div class="sec-head"><div class="kicker" style="color:#D7263D">Contact</div><h2>LET'S <span>TALK LINE</span></h2>
   <p>Distributors, wholesalers, retailers and online sellers are welcome. Tell us your market, the line types and the quantities you need; we will reply with prices and samples.</p></div>
+  <form class="eform" id="eform">
+    <div><label for="f_name">Name *</label><input id="f_name" name="name" required maxlength="80"></div>
+    <div><label for="f_company">Company *</label><input id="f_company" name="company" required maxlength="120"></div>
+    <div><label for="f_email">Email *</label><input id="f_email" name="email" type="email" required maxlength="120"></div>
+    <div><label for="f_country">Country *</label><input id="f_country" name="country" required maxlength="60"></div>
+    <div><label for="f_product">Product</label><select id="f_product" name="product"><option value="">Select</option><option value="pe-braid">PE Braid</option><option value="fluorocarbon">Fluorocarbon</option><option value="nylon">Nylon Mono</option><option value="oem">OEM / Private Label</option><option value="other">Other</option></select></div>
+    <div><label for="f_qty">Quantity</label><input id="f_qty" name="quantity" maxlength="80" placeholder="e.g. 2,000 spools"></div>
+    <div class="full"><label for="f_msg">Message *</label><textarea id="f_msg" name="message" required maxlength="3000" placeholder="Line types, sizes, lengths, colours, target price, packaging..."></textarea></div>
+    <input class="hp" name="website" tabindex="-1" autocomplete="off">
+    <div class="full"><button class="btn red" type="submit">Send Enquiry</button> <small style="color:#6C757D">By sending you agree to our <a href="/privacy/" style="color:#1a87c0">Privacy Policy</a>.</small></div>
+    <div class="msg" id="f_status"></div>
+  </form>
+  <script>
+  (function(){var f=document.getElementById('eform'),st=document.getElementById('f_status');
+  var q=new URLSearchParams(location.search).get('product');if(q)f.product.value=q;
+  f.addEventListener('submit',function(e){e.preventDefault();var d={};new FormData(f).forEach(function(v,k){d[k]=v});
+  st.style.color='#0B2545';st.textContent='Sending...';
+  fetch('/api/enquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(d)}).then(function(r){return r.json()}).then(function(r){
+   if(r.ok){f.reset();st.style.color='#1a7f37';st.textContent='Thank you. Your enquiry has been sent and we will reply by email.';}else throw 0;
+  }).catch(function(){st.style.color='#D7263D';st.innerHTML='Sending failed. Please email us directly at <a href="mailto:gd@taichifishing.com">gd@taichifishing.com</a>.';});});})();
+  </script>
+  </div>
   <div class="box">
-    <div class="row"><b>Email</b><span><a href="mailto:1007881011@qq.com">1007881011@qq.com</a><br><a href="mailto:836348669@qq.com">836348669@qq.com</a></span></div>
-    <div class="row"><b>Facebook</b><span>杨茜</span></div>
+    <div class="row"><b>Email</b><span><a href="mailto:gd@taichifishing.com">gd@taichifishing.com</a><br><a href="mailto:yx@taichifishing.com">yx@taichifishing.com</a></span></div>
+    <div class="row"><b>Facebook</b><span style="display:flex;align-items:center;gap:12px"><img src="assets/fb_avatar.webp?v=2" alt="Facebook profile photo of 杨茜" width="48" height="48" style="width:48px;height:48px;border-radius:50%;object-fit:cover;border:2px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.15)"><span>杨茜 <small style="display:block;font-size:12px;font-weight:500;color:#6b7785;letter-spacing:.3px">Search “杨茜” on Facebook · look for this photo</small></span></span></div>
+    <div class="row"><b>Office</b><span>Beijing, China</span></div>
+    <div class="row"><b>Factory</b><span>Zhejiang, China (partner factory)</span></div>
     <div class="row"><b>Website</b><span>taichifishing.com</span></div>
     <div class="row"><b>Company</b><span style="font-size:16px">Beijing Zaiqi Matrix Information Technology Co., Ltd.</span></div>
-    <a class="btn red" href="mailto:1007881011@qq.com?cc=836348669@qq.com&subject=Wholesale%20enquiry%20-%20TAI%20CHI%20fishing%20line" style="margin-top:8px">Send Enquiry</a>
+    <a class="btn red" href="mailto:gd@taichifishing.com?cc=yx@taichifishing.com&subject=Wholesale%20enquiry%20-%20TAI%20CHI%20fishing%20line" style="margin-top:8px">Email Us</a>
   </div>
 </div></section>
 
 <footer><div class="wrap">
   <div>© 2027 TAI CHI FISHING · A brand of Beijing Zaiqi Matrix Information Technology Co., Ltd. · 北京再启矩阵信息技术有限公司</div>
-  <div id="icp"></div>
+  <div><a href="/privacy/">Privacy Policy</a></div>
 </div></footer>
 </body>
 </html>
